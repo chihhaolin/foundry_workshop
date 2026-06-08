@@ -1,8 +1,11 @@
 # Environment
 .env
+.env.*
 .env.local
 .env.*.local
 *.env
+*.tmp
+*.temp
 
 # Python
 __pycache__/
